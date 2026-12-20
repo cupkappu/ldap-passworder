@@ -261,7 +261,10 @@ npm run lint
 
 ## 许可证
 
-MIT
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本项目自有代码采用 [MITNC-1.0](LICENSE) 许可 — © 2025 cupkappu。
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 中列出的第三方起始模板资源不在本许可范围内，仍适用其原有许可。
 
 ## 贡献
 
